@@ -1,5 +1,7 @@
 # STT 2.0 錄音轉逐字稿
 
+**[下載 Windows 安裝檔 STT-Setup-2.0.exe](https://github.com/ericr0327-web/STT/raw/refs/heads/main/STT-Setup-2.0.exe)** · 1.17 MB · 未簽章測試版
+
 Windows 10 / 11 x64 測試版。安裝後自動開啟，不需要 Python。錄音只在本機處理。
 
 初次使用精簡版請連網下載 Whisper Base 多語模型（約 148 MB）。下載後可以離線辨識。
@@ -17,3 +19,9 @@ Windows 10 / 11 x64 測試版。安裝後自動開啟，不需要 Python。錄�
 
 - [whisper.cpp 1.7.6 與 JFK 測試錄音](https://github.com/ggml-org/whisper.cpp/tree/v1.7.6)
 - [Whisper Base](https://huggingface.co/ggerganov/whisper.cpp/blob/main/ggml-base.bin)
+
+## 範例實測
+
+[範例錄音](demo.wav) · [辨識文字](demo.txt)
+
+使用相同版本的 whisper.cpp 和 Base 模型在 Linux 測試，Windows 安裝及介面尚待實機驗證。安裝檔 SHA-256 為 `9e605bb84f49847bb0b8231abfbf3d77b76ff2517b1d4039f7b5ed678dee898d`。
