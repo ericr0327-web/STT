@@ -1,8 +1,15 @@
-# STT 2.1 錄音轉逐字稿
+# STT 2.2 錄音轉逐字稿
 
-**[下載 Windows 安裝檔 STT-Setup-2.1.exe](https://github.com/ericr0327-web/STT/raw/refs/heads/main/STT-Setup-2.1.exe)** · 1.18 MB · 未簽章測試版
+**[下載 Windows 安裝檔 STT-Setup-2.2.exe](https://github.com/ericr0327-web/STT/raw/refs/heads/main/STT-Setup-2.2.exe)** · 2.01 MB · 未簽章測試版
 
 Windows 10 / 11 x64。請先儲存逐字稿、關閉舊版，再雙擊安裝。程式會自動開啟，無需安裝 Python。錄音只在本機處理。
+
+## 2.2 進度與效能更新
+
+- 開始辨識後每秒顯示經過時間及程式 CPU 活動。處理第一段時無須等百分比出現才知道程式是否有在運算。CPU 活動僅供參考。
+- 台語與台華混說錄音超過 18 秒時，程式會在較安靜處切段，每段完成後更新文字和進度。取消後可儲存已完成的部分。分段與減少重試可能影響斷句與準確度，請對照錄音校對。
+- 安裝程式會在 Windows 回報支援 AVX2 時選用最佳化版本。更新時沿用原本的模型，不需先解除安裝。
+- 同一時間只執行一個辨識工作，以免多個程式搶用 CPU。若持續沒有進度，請先用短錄音測試，並記下錄音長度、使用語言及工作管理員中 STT.exe 的 CPU 使用率。
 
 ## 台語與自動辨識
 
@@ -33,4 +40,4 @@ Windows 10 / 11 x64。請先儲存逐字稿、關閉舊版，再雙擊安裝。�
 
 在 Linux 以相同分流程式和模型測試，三段[台語例句](https://huggingface.co/datasets/sarahwei/Taiwanese-Minnan-Example-Sentences)皆選到 Breeze，英文範例選到英文。台語「頭家」被轉寫為「老闆」。樣本僅供功能驗證，Windows 介面及安裝流程尚待實機測試。
 
-安裝檔 SHA-256 為 `e993d3fab3344f599388e02afee0194b42185b8418f329475f5d38732998f3c5`。
+安裝檔 SHA-256 為 `d25ed6a7644fd509a6f9fd41f5757b4c89def30c9eeda68085ec2e8a1c807e74`。
